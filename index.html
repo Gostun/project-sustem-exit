@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Регистрация пользователя</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h2>Sign in to your account to continue</h2>
+
+        <label for="login"></label>
+        <input type="text" id="login" placeholder="&#128100; Email" />
+        <div id="loginError" class="error"></div>
+
+        <label for="password"></label>
+        <input type="password" id="password" placeholder="&#128274; Password" />
+        <div id="passwordError" class="error"></div>
+
+        <button id="knop">Вход</button>
+
+        <div id="successMessage" class="message success" style="display:none;">
+            Добро пожаловать, <span id="welcomeUsername"></span>
+        </div>
+        <div class="two-factor">
+            <h2>Two-Factor Authentication</h2>
+            <p>Enter the 6-digit code from the Google Authenticator app</p>
+
+            <div class="code-inputs">
+                <input type="text" maxlength="1" inputmode="numeric" />
+                <input type="text" maxlength="1" inputmode="numeric" />
+                <input type="text" maxlength="1" inputmode="numeric" />
+                <input type="text" maxlength="1" inputmode="numeric" />
+                <input type="text" maxlength="1" inputmode="numeric" />
+                <input type="text" maxlength="1" inputmode="numeric" />
+            </div>
+            <p id="twofaInfo" class="twofa-info" style="display:none;"></p>
+            <p id="twofaError" class="twofa-error" style="display:none;" aria-live="polite"></p>
+
+
+            <button id="new_code">Get new</button>
+            <button id="continue">Continue</button>
+        </div>
+
+        <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,201 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #067ec4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: rgb(15, 11, 11);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 320px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #05f096;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #05f096;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 4px;
+    border: 1px solid #149425;
+    box-sizing: border-box;
+}
+
+.error {
+    color: #d9534f;
+    font-size: 0.9em;
+    margin-top: 5px;
+}
+
+button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 10px;
+    background-color: #04c544;
+    border: none;
+    border-radius: 4px;
+    color: rgb(15, 1, 1);
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.message {
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 4px;
+    display: none;
+}
+
+.success {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.welcome {
+    font-weight: bold;
+    color: #155724;
+}
+
+.two-factor {
+    text-align: center;
+    background: #fff;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    width: 320px;
+    margin: 80px auto;
+    font-family: "Segoe UI", sans-serif;
+}
+
+p {
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.code-inputs {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.code-inputs input {
+    width: 40px;
+    height: 50px;
+    text-align: center;
+    font-size: 24px;
+    border: 1px solid #05e274;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.code-inputs input:focus {
+    border-color: #00f867;
+    box-shadow: 0 0 5px rgba(248, 79, 1, 0.925);
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.two-factor {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    display: none;
+    width: 90%;
+    max-width: 320px;
+    text-align: center;
+    background: #050000;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    margin: 0;
+}
+
+.container.show-2fa::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, .45);
+    border-radius: 8px;
+    z-index: 5;
+}
+
+.twofa-info {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #155e75;
+    /* темно-бирюзовый */
+    background: #cffafe;
+    /* светло-бирюзовый фон */
+    border: 1px solid #a5f3fc;
+    border-radius: 8px;
+    padding: 8px 10px;
+}
+
+.twofa-error {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #991b1b;
+    /* бордовый */
+    background: #fee2e2;
+    /* розовый фон */
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    padding: 8px 10px;
+}
+
+
+/* мини-анимация ошибки (по желанию) */
+
+@keyframes shake {
+    10%,
+    90% {
+        transform: translateX(-2px);
+    }
+    20%,
+    80% {
+        transform: translateX( 4px);
+    }
+    30%,
+    50%,
+    70% {
+        transform: translateX(-6px);
+    }
+    40%,
+    60% {
+        transform: translateX( 6px);
+    }
+}
+
+.twofa-error.shake {
+    animation: shake .4s;
+}
